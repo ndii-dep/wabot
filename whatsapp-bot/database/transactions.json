@@ -1,0 +1,18 @@
+[
+  {
+    "id": "TRX-NEARA01",
+    "orderId": "ORD-ARCHIVE01",
+    "productId": "produk02",
+    "productName": "Panel Pterodactyl 4GB",
+    "amount": 27000,
+    "method": "Transfer Bank (Verifikasi Admin)",
+    "gatewayRef": "MANUAL-20261226-001",
+    "paymentStatus": "Lunas",
+    "verifiedBy": "6285800650661",
+    "verificationSource": "admin_manual",
+    "customerNumber": "6281234567890",
+    "customerName": "Raka Pratama",
+    "createdAt": "2026-12-26T14:20:00.000Z",
+    "verifiedAt": "2026-12-26T14:25:00.000Z"
+  }
+]

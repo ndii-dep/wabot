@@ -1,0 +1,41 @@
+[
+  {
+    "id": "produk01",
+    "name": "Panel Pterodactyl 1GB",
+    "category": "Hosting",
+    "price": 10000,
+    "discountPercent": 0,
+    "stock": 25,
+    "description": "Panel Pterodactyl RAM 1GB, CPU 50%, SSD 5GB aktif 30 hari. Cocok untuk bot WhatsApp Node.js.",
+    "active": true,
+    "createdBy": "6285800650661",
+    "createdAt": "2026-12-12T08:00:00.000Z",
+    "updatedAt": "2026-12-12T08:00:00.000Z"
+  },
+  {
+    "id": "produk02",
+    "name": "Panel Pterodactyl 4GB",
+    "category": "Hosting",
+    "price": 30000,
+    "discountPercent": 10,
+    "stock": 14,
+    "description": "Panel Pterodactyl RAM 4GB, CPU 150%, SSD 20GB, backup harian & uptime tinggi.",
+    "active": true,
+    "createdBy": "6285800650661",
+    "createdAt": "2026-12-12T08:05:00.000Z",
+    "updatedAt": "2026-12-20T09:00:00.000Z"
+  },
+  {
+    "id": "produk03",
+    "name": "Sewa Neara Bot Grup (30 Hari)",
+    "category": "Layanan Bot",
+    "price": 25000,
+    "discountPercent": 0,
+    "stock": 10,
+    "description": "Integrasi Neara Bot ke 1 grup WhatsApp dengan proteksi antilink, welcome, game, dan AI.",
+    "active": true,
+    "createdBy": "6285800650661",
+    "createdAt": "2026-12-15T11:00:00.000Z",
+    "updatedAt": "2026-12-15T11:00:00.000Z"
+  }
+]

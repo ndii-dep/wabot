@@ -1,0 +1,20 @@
+[
+  {
+    "id": "faq-cara-pesan",
+    "keywords": ["cara pesan", "cara order", "gimana beli", "bagaimana beli"],
+    "question": "Bagaimana cara memesan produk?",
+    "answer": "Ketik `.shop` untuk melihat katalog produk, lalu ketik `.buy <id_produk>` untuk melihat detail dan instruksi pemesanan, atau `.order <id_produk>|<jumlah>|<voucher_opsional>` untuk membuat pesanan langsung."
+  },
+  {
+    "id": "faq-pembayaran",
+    "keywords": ["metode bayar", "cara bayar", "pembayaran", "bayar pakai apa"],
+    "question": "Metode pembayaran apa saja yang didukung?",
+    "answer": "Kami mendukung verifikasi manual admin (transfer bank) serta integrasi payment gateway resmi (Midtrans / Xendit / Tripay) bila dikonfigurasi pada server. Pembayaran hanya dinyatakan lunas setelah diverifikasi resmi, bukan hanya dari pesan konfirmasi."
+  },
+  {
+    "id": "faq-garansi",
+    "keywords": ["garansi", "jam layanan", "operasional", "buka jam berapa"],
+    "question": "Kapan jam layanan Neara Digital Store?",
+    "answer": "Layanan pelanggan aktif pukul 08:00 - 22:00 WIB setiap hari. Pesanan masuk diproses sesuai antrean setelah pembayaran terverifikasi."
+  }
+]

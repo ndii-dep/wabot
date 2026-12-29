@@ -1,0 +1,17 @@
+{
+  "prefix": ".",
+  "mode": "public",
+  "autoRead": true,
+  "autoReplyFaq": true,
+  "antiSpam": true,
+  "handleSelfMessages": true,
+  "stickerPackname": "Sticker By",
+  "stickerAuthor": "Neara Bot",
+  "welcomeMessage": "Selamat datang di *{group}*! Ketik `.menu` untuk melihat layanan Neara Bot.",
+  "disabledPlugins": [],
+  "bannedNumbers": [],
+  "stats": {
+    "totalCommands": 12,
+    "startedAt": "2026-12-29T01:00:00.000Z"
+  }
+}

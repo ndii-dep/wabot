@@ -1,0 +1,12 @@
+[
+  {
+    "id": "PROMO-AKHIRTAHUN",
+    "title": "Promo Panel 4GB Hemat 10%",
+    "description": "Diskon langsung 10% untuk pembelian Panel Pterodactyl 4GB bulan ini.",
+    "productId": "produk02",
+    "discountPercent": 10,
+    "active": true,
+    "createdBy": "6285800650661",
+    "createdAt": "2026-12-20T09:00:00.000Z"
+  }
+]

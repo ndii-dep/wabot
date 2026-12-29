@@ -1,0 +1,33 @@
+{
+  "name": "neara-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Neara Bot — Dekat Meski Jauh. Modular Entertainment, Productivity, Administration and Business WhatsApp Bot.",
+  "main": "otak.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node otak.js",
+    "dev": "node --watch otak.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.9",
+    "dotenv": "^16.4.7",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.5"
+  },
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "neara-bot",
+    "marketplace",
+    "plugin-system"
+  ],
+  "author": "Handi",
+  "license": "MIT"
+}

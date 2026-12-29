@@ -1,0 +1,8 @@
+{
+  "name": "Remix Neara Bot — Dekat Meski Jauh",
+  "description": "Control deck and modular WhatsApp bot suite featuring Business \u0026 Marketplace, Plugin Management, protected Main Owner access, and live command testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

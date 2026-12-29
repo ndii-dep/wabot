@@ -1,0 +1,47 @@
+[
+  {
+    "number": "6285800650661",
+    "name": "Handi",
+    "bio": "Main Owner & Super Administrator Neara Bot.",
+    "balance": 50000,
+    "xp": 1320,
+    "level": 7,
+    "commandCount": 12,
+    "gameWins": 0,
+    "promoOptIn": true,
+    "lastDaily": null,
+    "lastWork": null,
+    "joinedAt": "2026-12-29T01:00:00.000Z",
+    "lastSeen": "2026-12-29T02:34:06.632Z"
+  },
+  {
+    "number": "6281234567890",
+    "name": "Raka Pratama",
+    "bio": "Pengguna premium Neara Bot.",
+    "balance": 8500,
+    "xp": 480,
+    "level": 3,
+    "commandCount": 0,
+    "gameWins": 0,
+    "promoOptIn": true,
+    "lastDaily": null,
+    "lastWork": null,
+    "joinedAt": "2026-12-29T01:10:00.000Z",
+    "lastSeen": "2026-12-29T02:00:00.000Z"
+  },
+  {
+    "number": "6289876543210",
+    "name": "Dina Kartika",
+    "bio": "Pelanggan Neara Digital Store.",
+    "balance": 2400,
+    "xp": 150,
+    "level": 2,
+    "commandCount": 0,
+    "gameWins": 0,
+    "promoOptIn": true,
+    "lastDaily": null,
+    "lastWork": null,
+    "joinedAt": "2026-12-29T01:20:00.000Z",
+    "lastSeen": "2026-12-29T02:00:00.000Z"
+  }
+]

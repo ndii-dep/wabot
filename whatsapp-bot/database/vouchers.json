@@ -1,0 +1,15 @@
+[
+  {
+    "code": "NEARA10",
+    "type": "percent",
+    "value": 10,
+    "minPurchase": 10000,
+    "maxDiscount": 15000,
+    "maxUsage": 50,
+    "usedCount": 1,
+    "active": true,
+    "expiresAt": "2027-03-31T23:59:59.000Z",
+    "createdBy": "6285800650661",
+    "createdAt": "2026-12-15T00:00:00.000Z"
+  }
+]
